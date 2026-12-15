@@ -6,22 +6,22 @@
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=ffffff)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=ffffff)
-![GSAP](https://img.shields.io/badge/GSAP-111111?style=for-the-badge&logo=greensock&logoColor=ffffff)
-![Counter-Strike 2](https://img.shields.io/badge/Counter--Strike_2-111111?style=for-the-badge&logo=counterstrike&logoColor=ffffff)
+[https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=ffffff]
+[https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=ffffff]
+[https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=ffffff]
+[https://img.shields.io/badge/GSAP-111111?style=for-the-badge&logo=greensock&logoColor=ffffff]
+[https://img.shields.io/badge/Counter--Strike_2-111111?style=for-the-badge&logo=counterstrike&logoColor=ffffff]
 
 </div>
 
 ---
 
-### О себе
+### About
 
-Создаю проекты в тёмной монохромной эстетике, интерактивный фронтенд и веб-интерфейсы для комьюнити-серверов **Counter-Strike 2**.
+Building dark monochrome web experiences, interactive frontends, and community interfaces for **Counter-Strike 2**.
 
-- Основной проект: **RIVN NOIR** — сайт CS2-комьюнити с интерактивным canvas-фоном, плавным микро-UX, мониторингом серверов и адаптацией под любые экраны.
-- Фокус: чистый однофайловый фронтенд, анимации на **GSAP** и **Canvas**, типографика и внимание к деталям.
+- Flagship project: **RIVN NOIR** — a CS2 community server hub featuring an interactive canvas background, fluid micro-UX, live server monitoring, and full responsive support.
+- Focus: self-contained frontend craft, **GSAP** & **Canvas** motion, typography, and detail-driven UI.
 
 ---
 
